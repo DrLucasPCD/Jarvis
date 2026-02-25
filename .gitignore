@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+agent.db
+.env
+.pytest_cache/
+bridge/wa_qr_bridge/node_modules/
+bridge/wa_qr_bridge/.npm-cache/
+bridge/wa_qr_bridge/.wwebjs_cache/
+bridge/wa_qr_bridge/runtime_status*.json
+.wwebjs_auth/
+.DS_Store
